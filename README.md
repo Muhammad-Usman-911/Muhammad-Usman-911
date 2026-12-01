@@ -190,7 +190,7 @@ https://911muhammadusman.netlify.app/ a POS app
 <h3>🛍️ SellMate</h3>
 <sub><b>SAAS · DESKTOP</b></sub>
 
-<p>Autopilot for businesses selling on Facebook: product library, <b>Messenger auto-replies</b> and bulk Marketplace listings, with licensing and installers, in a frosted-glass UI.</p>
+<p>Autopilot for businesses selling on Facebook: product library, <b>Messenger auto-replies</b> and bulk Marketplace listings, with licensing and installers. Owners pick their own look: themes, accent colours, wallpapers or their own photo under frosted-glass cards.</p>
 
 <p><a href="https://salemateweb.vercel.app/"><img src="https://img.shields.io/badge/Live_↗-3DDC84?style=flat-square" height="20" alt="Live"></a> <img src="https://img.shields.io/badge/private-21262D?style=flat-square" height="20" alt="private"></p>
 
