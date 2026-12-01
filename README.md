@@ -98,7 +98,7 @@ https://911muhammadusman.netlify.app/ a POS app
 <a href="https://autopilotweb.vercel.app/"><img src="https://img.shields.io/badge/ApplyPilot-4D8DFF?style=flat-square" alt="ApplyPilot"></a>
 <a href="https://ilmora-fe.vercel.app/"><img src="https://img.shields.io/badge/ILMORA-FF5734?style=flat-square" alt="ILMORA"></a>
 <a href="https://capturizy.vercel.app/"><img src="https://img.shields.io/badge/Capturizy-FF6A3D?style=flat-square" alt="Capturizy"></a>
-<a href="https://salemateweb.vercel.app/"><img src="https://img.shields.io/badge/SellMate-A855F7?style=flat-square" alt="SellMate"></a>
+<a href="https://sellmatefbmp.netlify.app/"><img src="https://img.shields.io/badge/SellMate-A855F7?style=flat-square" alt="SellMate"></a>
 <a href="https://videomanagerwebsite.vercel.app/"><img src="https://img.shields.io/badge/Video_Manager-8B7BFF?style=flat-square" alt="Video Manager"></a>
 <a href="https://stampsheet.vercel.app"><img src="https://img.shields.io/badge/StampSheet-3DDC84?style=flat-square" alt="StampSheet"></a>
 <a href="https://ocrxtrack.vercel.app/"><img src="https://img.shields.io/badge/ocrXtrack-22D3EE?style=flat-square" alt="ocrXtrack"></a>
