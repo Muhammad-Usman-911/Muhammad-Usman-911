@@ -93,6 +93,7 @@ https://911muhammadusman.netlify.app/ a POS app
 <div align="center">
 
 <b>Live now</b>&nbsp;&nbsp;
+<a href="https://pin-autoposter.vercel.app/"><img src="https://img.shields.io/badge/Pinbloom-FF2D87?style=flat-square" alt="Pinbloom"></a>
 <a href="https://interviewladder.netlify.app/"><img src="https://img.shields.io/badge/Interview_Ladder-C6F432?style=flat-square" alt="Interview Ladder"></a>
 <a href="https://gitcompass-seven.vercel.app/"><img src="https://img.shields.io/badge/Git_Compass-22D3EE?style=flat-square" alt="Git Compass"></a>
 <a href="https://autopilotweb.vercel.app/"><img src="https://img.shields.io/badge/ApplyPilot-4D8DFF?style=flat-square" alt="ApplyPilot"></a>
@@ -108,6 +109,24 @@ https://911muhammadusman.netlify.app/ a POS app
 <br/>
 
 <table>
+<tr>
+<td colspan="2">
+
+<h3 align="center">🆕 Just shipped: 🌸 Pinbloom</h3>
+<p align="center"><sub><b>PWA · AUTOMATION · AI</b></sub></p>
+
+<p align="center">
+<a href="https://github.com/Muhammad-Usman-911/pin-autoposter/blob/main/docs/pinbloom-guide.mp4"><img src="assets/pinbloom.jpg" width="88%" alt="Pinbloom guide video: click to watch"></a>
+</p>
+
+<p align="center">Drop a batch of pictures, pick a genre, and Pinbloom posts them to <b>Pinterest one at a time</b>, each with its own title, description and hashtags. <b>Gemini reads every picture</b> to write them, and a <b>Supabase cron</b> keeps posting while your phone is off.</p>
+
+<p align="center"><a href="https://pin-autoposter.vercel.app/"><img src="https://img.shields.io/badge/Live_↗-FF2D87?style=flat-square" height="20" alt="Live"></a> <a href="https://github.com/Muhammad-Usman-911/pin-autoposter"><img src="https://img.shields.io/badge/Code-30363D?style=flat-square" height="20" alt="Code"></a> <a href="https://github.com/Muhammad-Usman-911/pin-autoposter/blob/main/docs/pinbloom-guide.mp4"><img src="https://img.shields.io/badge/▶_Watch_the_1--min_guide-3A0D27?style=flat-square" height="20" alt="Watch the guide video"></a></p>
+
+<p align="center"><code>Vite</code> <code>PWA</code> <code>Supabase Edge Functions</code> <code>pg_cron</code> <code>Pinterest API</code> <code>Gemini</code> <code>GitHub Actions</code></p>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -411,6 +430,10 @@ Games are why I started coding. Pygame taught me the game loop, sprites and coll
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Muhammad-Usman-911&theme=github_dark" alt="Repos per language" width="49%" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Muhammad-Usman-911&theme=github_dark" alt="Most commit language" width="49%" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Muhammad-Usman-911&theme=github_dark" alt="Stats" width="49%" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Muhammad-Usman-911&bg_color=0D1117&color=E8F0EC&line=3DDC84&point=22D3EE&area=true&area_color=3DDC84&hide_border=true&radius=8&custom_title=Contribution%20activity" width="100%" alt="Contribution activity graph" />
 
 <br/><br/>
 
