@@ -93,6 +93,7 @@ https://911muhammadusman.netlify.app/ a POS app
 <div align="center">
 
 <b>Live now</b>&nbsp;&nbsp;
+<a href="https://awn-psi-nine.vercel.app/"><img src="https://img.shields.io/badge/Awn-9B6BFF?style=flat-square" alt="Awn"></a>
 <a href="https://pin-autoposter.vercel.app/"><img src="https://img.shields.io/badge/Pinbloom-FF2D87?style=flat-square" alt="Pinbloom"></a>
 <a href="https://interviewladder.netlify.app/"><img src="https://img.shields.io/badge/Interview_Ladder-C6F432?style=flat-square" alt="Interview Ladder"></a>
 <a href="https://gitcompass-seven.vercel.app/"><img src="https://img.shields.io/badge/Git_Compass-22D3EE?style=flat-square" alt="Git Compass"></a>
@@ -112,7 +113,25 @@ https://911muhammadusman.netlify.app/ a POS app
 <tr>
 <td colspan="2">
 
-<h3 align="center">🆕 Just shipped: 🌸 Pinbloom</h3>
+<h3 align="center">🆕 Newest: 🎙️ Awn</h3>
+<p align="center"><sub><b>ANDROID · WINDOWS · VOICE ASSISTANT</b></sub></p>
+
+<p align="center">
+<a href="https://awn-psi-nine.vercel.app/"><img src="assets/awn.webp" width="88%" alt="Awn website: Less touching. More doing."></a>
+</p>
+
+<p align="center">Say <b>“Hey Awn”</b>, then what you need. A free, <b>hands-free voice assistant</b> for Android and Windows: it reads your messages aloud and sends replies, handles calls, maps and music, and on the PC an <b>eye mouse</b> moves the cursor by looking. No account.</p>
+
+<p align="center"><a href="https://awn-psi-nine.vercel.app/"><img src="https://img.shields.io/badge/Live_↗-9B6BFF?style=flat-square" height="20" alt="Live"></a> <img src="https://img.shields.io/badge/private-21262D?style=flat-square" height="20" alt="private"></p>
+
+<p align="center"><code>Android</code> <code>Windows</code> <code>Voice Control</code> <code>Eye Tracking</code> <code>JavaScript</code></p>
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+<h3 align="center">🌸 Pinbloom</h3>
 <p align="center"><sub><b>PWA · AUTOMATION · AI</b></sub></p>
 
 <p align="center">
