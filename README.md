@@ -42,7 +42,7 @@ I build responsive front ends with **React, Next.js and Angular**, and solid bac
 
 ```js
 const usman = {
-  role: "Full Stack Developer @ EIE · Software Engineer @ Nexium",
+  role: "Full Stack Engineer @ Qitaf Group · Software Engineer @ Nexium",
   stack: ["React", "Next.js", "Angular", "NestJS", "FastAPI", "Electron"],
   realtime: ["WebSockets", "WebRTC", "Server-Sent Events"],
   currentlyLearning: ["Unity", "Machine Learning"],
@@ -71,8 +71,9 @@ const usman = {
 
 | Role | Company | When |
 | :-- | :-- | :-- |
-| 🟢 **Full Stack Developer** | Electronic Interconnect Engineering (EIE) · Islamabad | Nov 2026 – Present |
+| 🟢 **Full Stack Engineer** | Qitaf Group · Islamabad | Dec 2026 – Present |
 | 🟢 **Software Engineer** *(part-time, hybrid)* | Nexium Technologies · Rawalpindi | Oct 2026 – Present |
+| **Full Stack Developer** | Electronic Interconnect Engineering (EIE) · Islamabad | Nov 2026 – Dec 2026 |
 | **Full Stack Web Developer** | BXTrack Solutions · Rawalpindi | Jan 2025 – Apr 2026 |
 | **Freelance Developer** | Remote | May 2024 – Present |
 | **MEAN Stack Developer** *(intern)* | NASTECSOL · Islamabad | Apr 2024 – Jun 2024 |
@@ -81,7 +82,8 @@ const usman = {
 <details>
 <summary><b>⚡ Highlights from BXTrack</b></summary>
 <br/>
-https://911muhammadusman.netlify.app/ a POS app
+
+- Built a Jira/Trello-style Kanban board, Electron automation bots with Puppeteer, and a POS app
 - Improved performance with **Redis** and **TanStack Query**, and added **MFA** across projects
 
 </details>
@@ -93,6 +95,8 @@ https://911muhammadusman.netlify.app/ a POS app
 <div align="center">
 
 <b>Live now</b>&nbsp;&nbsp;
+<a href="https://koma-reel.vercel.app/"><img src="https://img.shields.io/badge/Koma_Reel-FFD400?style=flat-square" alt="Koma Reel"></a>
+<a href="https://likhai-sigma.vercel.app/"><img src="https://img.shields.io/badge/Likhai-2B2F86?style=flat-square" alt="Likhai"></a>
 <a href="https://awn-psi-nine.vercel.app/"><img src="https://img.shields.io/badge/Awn-9B6BFF?style=flat-square" alt="Awn"></a>
 <a href="https://pin-autoposter.vercel.app/"><img src="https://img.shields.io/badge/Pinbloom-FF2D87?style=flat-square" alt="Pinbloom"></a>
 <a href="https://interviewladder.netlify.app/"><img src="https://img.shields.io/badge/Interview_Ladder-C6F432?style=flat-square" alt="Interview Ladder"></a>
@@ -113,7 +117,97 @@ https://911muhammadusman.netlify.app/ a POS app
 <tr>
 <td colspan="2">
 
-<h3 align="center">🆕 Newest: 🎙️ Awn</h3>
+<h3 align="center">🆕 Newest: 🏺 Gulak</h3>
+<p align="center"><sub><b>ANDROID · IOS · WEB · MONEY</b></sub></p>
+
+<p align="center"><img src="assets/gulak.webp" width="88%" alt="Gulak website: See how much of your salary is really left"></p>
+
+<p align="center">A <b>money pot for your salary</b>: bills are set aside first, so you see what is really safe to spend each day. Tracks loans and instalments, and <b>Munshi</b>, a helper bot that runs on the phone, understands lines like “petrol 500”. English, Urdu and Roman Urdu, with four looks from Pakistani crafts.</p>
+
+<p align="center"><img src="https://img.shields.io/badge/in_development-B45309?style=flat-square" height="20" alt="in development"> <img src="https://img.shields.io/badge/private-21262D?style=flat-square" height="20" alt="private"></p>
+
+<p align="center"><code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>Supabase</code> <code>pnpm monorepo</code></p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://koma-reel.vercel.app/"><img src="assets/komareel.webp" width="100%" alt="Koma Reel screenshot"></a>
+
+<h3>💥 Koma Reel</h3>
+<sub><b>WEB APP · AI · VIDEO</b></sub>
+
+<p>Turns manga, manhwa and comic pages into a <b>voiced video</b>. Panels, OCR, voices and video encoding all run <b>in the browser</b>; pages are never uploaded.</p>
+
+<p><a href="https://koma-reel.vercel.app/"><img src="https://img.shields.io/badge/Live_↗-3DDC84?style=flat-square" height="20" alt="Live"></a> <img src="https://img.shields.io/badge/private-21262D?style=flat-square" height="20" alt="private"></p>
+
+<p><code>React</code> <code>TypeScript</code> <code>ONNX Runtime</code> <code>WebCodecs</code></p>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://likhai-sigma.vercel.app/"><img src="assets/likhai.webp" width="100%" alt="Likhai screenshot"></a>
+
+<h3>✍️ Likhai</h3>
+<sub><b>PWA · AI</b></sub>
+
+<p>Photograph a handwritten page, say what to change, and get it <b>written out fresh as a PDF</b>, even in <b>your own handwriting</b>. English and Urdu.</p>
+
+<p><a href="https://likhai-sigma.vercel.app/"><img src="https://img.shields.io/badge/Live_↗-3DDC84?style=flat-square" height="20" alt="Live"></a> <img src="https://img.shields.io/badge/private-21262D?style=flat-square" height="20" alt="private"></p>
+
+<p><code>Next.js</code> <code>TypeScript</code> <code>Gemini</code> <code>Tailwind</code></p>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/nextmove.webp" width="100%" alt="Next Move screenshot">
+
+<h3>🦉 Next Move</h3>
+<sub><b>PWA · GAME COMPANION</b></sub>
+
+<p>Answers <b>“What should I do next?”</b> for OwO Bot players: top three steps, team tests, calculators and timers. Works offline, no login. Unofficial fan app.</p>
+
+<p><img src="https://img.shields.io/badge/in_development-B45309?style=flat-square" height="20" alt="in development"> <img src="https://img.shields.io/badge/private-21262D?style=flat-square" height="20" alt="private"></p>
+
+<p><code>JavaScript</code> <code>PWA</code> <code>Service Worker</code></p>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/tasbih.webp" width="100%" alt="Tasbih app screenshots">
+
+<h3>📿 Tasbih</h3>
+<sub><b>MOBILE APP · ISLAMIC</b></sub>
+
+<p>Dhikr counter with <b>prayer times, Qibla, Hijri calendar and the Quran</b>, plus a floating bubble on Android. Urdu, Arabic and English, no account.</p>
+
+<p><img src="https://img.shields.io/badge/private-21262D?style=flat-square" height="20" alt="private"></p>
+
+<p><code>React Native</code> <code>Expo</code> <code>TypeScript</code></p>
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+<h3 align="center">🛡️ Veil</h3>
+<p align="center"><sub><b>ANDROID · PRIVACY BROWSER</b></sub></p>
+
+<p align="center">An Android browser with a <b>built-in ad blocker</b> and a <b>WireGuard VPN client</b>: import a config from any provider, with a step-by-step guide in the app. Six colour themes.</p>
+
+<p align="center"><img src="https://img.shields.io/badge/in_development-B45309?style=flat-square" height="20" alt="in development"> <img src="https://img.shields.io/badge/private-21262D?style=flat-square" height="20" alt="private"></p>
+
+<p align="center"><code>Java</code> <code>Android</code> <code>WireGuard</code> <code>EasyList</code></p>
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+<h3 align="center">🎙️ Awn</h3>
 <p align="center"><sub><b>ANDROID · WINDOWS · VOICE ASSISTANT</b></sub></p>
 
 <p align="center">
@@ -317,7 +411,7 @@ https://911muhammadusman.netlify.app/ a POS app
 
 <div align="center">
 
-🎬 *Every project on [**my portfolio**](https://portfolio-green-rho-70.vercel.app/) has a launch video: hover a card to watch it.*
+🎬 *Many projects on [**my portfolio**](https://portfolio-green-rho-70.vercel.app/) have a launch video: hover a card to watch it.*
 
 **+ 60 more repos**: sliders, scroll animations, C# desktop apps and more → [**see all repositories**](https://github.com/Muhammad-Usman-911?tab=repositories)
 
